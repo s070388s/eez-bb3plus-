@@ -625,7 +625,7 @@
         "digikey": "1276-1009-1-ND",
         "mouser": "187-CL10B103KB8NNNC",
         "tme": "CL10B103KB8NNNC",
-        "lcsc": "C57112",
+        "lcsc": "C1588",
         "arrow-acna": "GRM033R61E103KA12D",
         "arrow-europe": "CL10B103KB8NNNC"
       },
@@ -850,7 +850,8 @@
         "arrow-acna": "RC0603FR-1310KL",
         "arrow-europe": "RC0603FR-1310KL"
       },
-      "custom": {}
+      "custom": {},
+      "buyToBreak": true
     },
     {
       "id": "4be144cb-81da-437b-9af5-c4022a0b8039",

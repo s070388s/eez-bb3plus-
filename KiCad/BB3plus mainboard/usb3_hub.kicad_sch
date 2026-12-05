@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "${project_name}")
-		(date "2026-11-20")
+		(date "2026-11-25")
 		(rev "${project_version}")
 		(company "${project_creator}")
 		(comment 1 "${project_license}")
@@ -20053,7 +20053,7 @@
 				(justify top)
 			)
 		)
-		(property "Value" "60R@100MHz"
+		(property "Value" "BLM18AG102SH1D"
 			(at 271.78 33.02 90)
 			(show_name no)
 			(do_not_autoplace no)

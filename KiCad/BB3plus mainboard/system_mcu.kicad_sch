@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "${project_name}")
-		(date "2026-11-20")
+		(date "2026-11-25")
 		(rev "${project_version}")
 		(company "${project_creator}")
 		(comment 1 "${project_license}")
@@ -14235,7 +14235,7 @@
 				(justify top)
 			)
 		)
-		(property "Value" "60R@100MHz"
+		(property "Value" "BLM18AG102SH1D"
 			(at 124.46 45.72 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16129,7 +16129,7 @@
 				)
 			)
 		)
-		(property "Mouser" "187-CL10A105KB8NNNC "
+		(property "Mouser" "187-CL10A105KL8NNNC"
 			(at 132.08 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -16140,7 +16140,7 @@
 				)
 			)
 		)
-		(property "TME" "CL10A105KB8NNNC"
+		(property "TME" "CL10B105KB8NQNC"
 			(at 132.08 58.42 0)
 			(hide yes)
 			(show_name no)

@@ -9,7 +9,7 @@
 	(paper "A4")
 	(title_block
 		(title "${project_name}")
-		(date "2026-11-20")
+		(date "2026-11-25")
 		(rev "${project_version}")
 		(company "${project_creator}")
 		(comment 1 "${project_license}")
@@ -8712,7 +8712,7 @@
 				)
 			)
 		)
-		(property "Mouser" "187-CL10A105KB8NNNC "
+		(property "Mouser" "187-CL10A105KL8NNNC"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8725,7 +8725,7 @@
 				)
 			)
 		)
-		(property "TME" "CL10A105KB8NNNC"
+		(property "TME" "CL10B105KB8NQNC"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35397,7 +35397,7 @@
 				)
 			)
 		)
-		(property "Mouser" "187-CL10A105KB8NNNC "
+		(property "Mouser" "187-CL10A105KL8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -35410,7 +35410,7 @@
 				)
 			)
 		)
-		(property "TME" "CL10A105KB8NNNC"
+		(property "TME" "CL10B105KB8NQNC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -40312,7 +40312,7 @@
 				)
 			)
 		)
-		(property "Mouser" "187-CL10A105KB8NNNC "
+		(property "Mouser" "187-CL10A105KL8NNNC"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -40325,7 +40325,7 @@
 				)
 			)
 		)
-		(property "TME" "CL10A105KB8NNNC"
+		(property "TME" "CL10B105KB8NQNC"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -60749,7 +60749,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "60R@100MHz"
+		(property "Value" "BLM18AG102SH1D"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "e8b6dd64-9690-4f73-b934-c5ac520232a6")
@@ -67427,7 +67427,7 @@
 				)
 			)
 		)
-		(property "Mouser" "187-CL10A105KB8NNNC "
+		(property "Mouser" "187-CL10A105KL8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -67440,7 +67440,7 @@
 				)
 			)
 		)
-		(property "TME" "CL10A105KB8NNNC"
+		(property "TME" "CL10B105KB8NQNC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -83832,7 +83832,7 @@
 				)
 			)
 		)
-		(property "Mouser" "187-CL10A105KB8NNNC "
+		(property "Mouser" "187-CL10A105KL8NNNC"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -83845,7 +83845,7 @@
 				)
 			)
 		)
-		(property "TME" "CL10A105KB8NNNC"
+		(property "TME" "CL10B105KB8NQNC"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -85569,7 +85569,7 @@
 				)
 			)
 		)
-		(property "Mouser" "187-CL10A105KB8NNNC "
+		(property "Mouser" "187-CL10A105KL8NNNC"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -85582,7 +85582,7 @@
 				)
 			)
 		)
-		(property "TME" "CL10A105KB8NNNC"
+		(property "TME" "CL10B105KB8NQNC"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -85907,7 +85907,7 @@
 				)
 			)
 		)
-		(property "Mouser" "187-CL10A105KB8NNNC "
+		(property "Mouser" "187-CL10A105KL8NNNC"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -85920,7 +85920,7 @@
 				)
 			)
 		)
-		(property "TME" "CL10A105KB8NNNC"
+		(property "TME" "CL10B105KB8NQNC"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -103638,7 +103638,7 @@
 			(size 2.3114 0.5588)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.09090909091)
-			(net "RS485_TX_EN_DOUT2")
+			(net "RS485_TX_EN_DOUT2_TOUT")
 			(pinfunction "INB_3")
 			(pintype "input")
 			(solder_mask_margin 0.0635)
@@ -103674,7 +103674,7 @@
 			(size 2.3114 0.5588)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.09090909091)
-			(net "DIN2")
+			(net "DIN2_TIN")
 			(pinfunction "OUTE_6")
 			(pintype "output")
 			(solder_mask_margin 0.0635)
@@ -115097,7 +115097,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "60R@100MHz"
+		(property "Value" "BLM18AG102SH1D"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "1fd5f7d8-4517-4f14-8359-f491b8212900")
@@ -143979,7 +143979,7 @@
 				)
 			)
 		)
-		(property "Mouser" "187-CL10A105KB8NNNC "
+		(property "Mouser" "187-CL10A105KL8NNNC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -143992,7 +143992,7 @@
 				)
 			)
 		)
-		(property "TME" "CL10A105KB8NNNC"
+		(property "TME" "CL10B105KB8NQNC"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -145671,7 +145671,7 @@
 				(justify right top)
 			)
 		)
-		(property "Value" "60R@100MHz"
+		(property "Value" "BLM18AG102SH1D"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "a1a3c0e9-8caf-4350-982b-7ced423c3127")
@@ -154183,7 +154183,7 @@
 				)
 			)
 		)
-		(property "TME" "C0805C102J5GAC"
+		(property "TME" "CL10B102KB8NNNC"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -154261,7 +154261,7 @@
 				)
 			)
 		)
-		(property "Arrow (EUROPE)" "C0805C102J5GAC"
+		(property "Arrow (EUROPE)" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -156454,7 +156454,7 @@
 			(at -2 -25.7 270)
 			(size 0.2 0.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "RS485_TX_EN_DOUT2")
+			(net "RS485_TX_EN_DOUT2_TOUT")
 			(pinfunction "GPIO16_29")
 			(pintype "passive")
 			(uuid "07f1f15e-cca0-4bf1-8d58-ad8a6ae0b1cd")
@@ -157066,7 +157066,7 @@
 			(at -2 -12.1 270)
 			(size 0.2 0.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "DIN2")
+			(net "DIN2_TIN")
 			(pinfunction "CAM_GPIO0_GPIO34_97")
 			(pintype "passive")
 			(uuid "529de84c-6402-49b7-aebe-46f8a22d893c")
@@ -163423,7 +163423,7 @@
 			(at 0.750001 2.5032)
 			(size 0.1992 0.9064)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "RS485_TX_EN_DOUT2")
+			(net "RS485_TX_EN_DOUT2_TOUT")
 			(pinfunction "Y5_14")
 			(pintype "bidirectional")
 			(uuid "941d3eb8-3aeb-49fa-bd0f-a5107b11f415")
@@ -163459,7 +163459,7 @@
 			(at 2.478199 1.25 90)
 			(size 0.1992 0.8564)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "DIN2")
+			(net "DIN2_TIN")
 			(pinfunction "X7_18")
 			(pintype "bidirectional")
 			(uuid "272982e1-8024-4ae7-81ac-4cfd52f4ef61")
@@ -176392,7 +176392,7 @@
 				)
 			)
 		)
-		(property "Mouser" "187-CL10A105KB8NNNC "
+		(property "Mouser" "187-CL10A105KL8NNNC"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -176405,7 +176405,7 @@
 				)
 			)
 		)
-		(property "TME" "CL10A105KB8NNNC"
+		(property "TME" "CL10B105KB8NQNC"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -332916,7 +332916,7 @@
 		(end 440.873332 -5.7482)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "0010f3f5-899d-4ab4-b77a-077e97f0bffb")
 	)
 	(segment
@@ -332924,7 +332924,7 @@
 		(end 398.8 9.29)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "10ada07b-b835-483a-967c-ab094700676f")
 	)
 	(segment
@@ -332932,7 +332932,7 @@
 		(end 341 111.55)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "19c22826-701d-4083-bda6-3ac36dc60b76")
 	)
 	(segment
@@ -332940,7 +332940,7 @@
 		(end 485.395 -17.485)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "203d723f-451f-49b8-a834-5cbd17fdd277")
 	)
 	(segment
@@ -332948,7 +332948,7 @@
 		(end 398.87 9.22)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "2fb98ec5-f204-49fe-866e-63d6a11104e1")
 	)
 	(segment
@@ -332956,7 +332956,7 @@
 		(end 398.8 61.43)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "33942bfb-217e-450c-b35e-f6bd43138c42")
 	)
 	(segment
@@ -332964,7 +332964,7 @@
 		(end 426.445132 8.68)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "64b97333-f421-4011-84aa-bbf296b2d14c")
 	)
 	(segment
@@ -332972,7 +332972,7 @@
 		(end 485.42 -17.51)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "6a97f13f-581c-43e5-80cd-d6252c3255c2")
 	)
 	(segment
@@ -332980,7 +332980,7 @@
 		(end 485.395 -11.845)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "a2ff3eef-0f45-4947-9b0c-abd2356c907e")
 	)
 	(segment
@@ -332988,7 +332988,7 @@
 		(end 489.8782 75.9482)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "ae2fbc38-b054-4640-ba38-de85405363d6")
 	)
 	(segment
@@ -332996,7 +332996,7 @@
 		(end 479.2982 -5.7482)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "b8d3e05a-b4f1-413d-ac3f-4b0a20fdd782")
 	)
 	(segment
@@ -333004,7 +333004,7 @@
 		(end 423.370679 8.68)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "cbac63b0-4151-4fdc-b016-ce1a9f80c6c9")
 	)
 	(segment
@@ -333012,7 +333012,7 @@
 		(end 414.93 60.73)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "d001a6c3-3256-4a61-bcbd-85e2a55eb7a6")
 	)
 	(segment
@@ -333020,7 +333020,7 @@
 		(end 489.88 75.95)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "e7a2cc42-726c-499c-a16e-c52ed7f244b0")
 	)
 	(segment
@@ -333028,7 +333028,7 @@
 		(end 341.86 111.55)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "ecb526d2-79a9-43d0-ab82-9a599ae7fe6c")
 	)
 	(via
@@ -333036,7 +333036,7 @@
 		(size 0.45)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "05c28f3c-5949-4935-9e04-997795adad5c")
 	)
 	(via
@@ -333044,7 +333044,7 @@
 		(size 0.45)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "1485a39d-813f-45e9-96ce-7cfe86b5799d")
 	)
 	(via
@@ -333052,7 +333052,7 @@
 		(size 0.45)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "35465253-f233-4a6c-b2c4-e2a04a090ae8")
 	)
 	(via
@@ -333060,7 +333060,7 @@
 		(size 0.45)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "7669883c-98e7-45e6-9fca-6ace639f2a16")
 	)
 	(via
@@ -333068,7 +333068,7 @@
 		(size 0.45)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "8c6ac70e-e2e4-4455-9e2d-c813c15fc33a")
 	)
 	(via
@@ -333076,7 +333076,7 @@
 		(size 0.45)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "bd5ef885-cddb-41aa-9895-219980b77364")
 	)
 	(via
@@ -333084,7 +333084,7 @@
 		(size 0.45)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "d0b71895-9aaa-4114-a541-897674d9f0e8")
 	)
 	(via
@@ -333092,7 +333092,7 @@
 		(size 0.45)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "eb9b97ee-08c0-46df-a9ae-0f0113c09edc")
 	)
 	(segment
@@ -333100,7 +333100,7 @@
 		(end 489.85 75.95)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "04eb8447-6fa6-4f9c-b9e0-bf7dad6853f5")
 	)
 	(segment
@@ -333108,7 +333108,7 @@
 		(end 401.19 60.52)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "0f81d354-888c-4219-81d1-6ed801bc115f")
 	)
 	(segment
@@ -333116,7 +333116,7 @@
 		(end 388.430002 61.56)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "1128069d-876c-4fbf-ae71-e85600abc461")
 	)
 	(segment
@@ -333124,7 +333124,7 @@
 		(end 486.73 74.43)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "33c48dc7-0da1-4164-b2e8-5ab5dd46f6a0")
 	)
 	(segment
@@ -333132,7 +333132,7 @@
 		(end 414.72 60.52)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "374d7ce9-3ef6-48f6-a456-af67258c78c8")
 	)
 	(segment
@@ -333140,7 +333140,7 @@
 		(end 400.13 61.58)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "48deef80-eb3c-4d4c-a90f-26a9540fc0ad")
 	)
 	(segment
@@ -333148,7 +333148,7 @@
 		(end 398.87 9.22)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "4bc5a98f-4e3f-4c38-9644-63e73d727114")
 	)
 	(segment
@@ -333156,7 +333156,7 @@
 		(end 486.73 60.88)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "778ba3f5-6074-4a6a-a29e-c62273c818fc")
 	)
 	(segment
@@ -333164,7 +333164,7 @@
 		(end 355.8 94.190002)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "7c08e0e3-aa5f-4cb9-a833-e461cc972062")
 	)
 	(segment
@@ -333172,7 +333172,7 @@
 		(end 486.88 60.73)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "85deeea0-a079-4547-ba45-c084897c725f")
 	)
 	(segment
@@ -333180,7 +333180,7 @@
 		(end 355.8 111.59)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "a544de87-8139-435a-97eb-793fdae212b6")
 	)
 	(segment
@@ -333188,7 +333188,7 @@
 		(end 414.93 60.73)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "a5692410-c91e-4e7b-9afb-890cfa4ea5d4")
 	)
 	(segment
@@ -333196,7 +333196,7 @@
 		(end 399.248122 8.841878)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "b49dfb8e-a71e-4da3-bd96-85ff265b04a8")
 	)
 	(segment
@@ -333204,7 +333204,7 @@
 		(end 489.12 75.19)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "bd9f9871-8136-405a-96bf-e7497710a552")
 	)
 	(segment
@@ -333212,7 +333212,7 @@
 		(end 398.93 61.56)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "c5cfd2b3-d50d-442e-a1a5-306c180858ce")
 	)
 	(segment
@@ -333220,7 +333220,7 @@
 		(end 355.51 111.88)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "cedc617c-0cf9-44bc-9f53-538dcce2f96b")
 	)
 	(segment
@@ -333228,7 +333228,7 @@
 		(end 487.49 75.19)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "ebd12dfc-11d5-4c04-a23f-94582aad0891")
 	)
 	(segment
@@ -333236,7 +333236,7 @@
 		(end 354.71 112.68)
 		(width 0.1524)
 		(layer "In2.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "169a2039-d5a3-4c25-8af4-c52feacea477")
 	)
 	(segment
@@ -333244,7 +333244,7 @@
 		(end 355.51 111.88)
 		(width 0.1524)
 		(layer "In2.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "b9714649-4b78-4e6d-b8ab-8acd4e0d9749")
 	)
 	(segment
@@ -333252,7 +333252,7 @@
 		(end 342.99 112.68)
 		(width 0.1524)
 		(layer "In2.Cu")
-		(net "RS485_TX_EN_DOUT2")
+		(net "RS485_TX_EN_DOUT2_TOUT")
 		(uuid "f577a202-4d7c-47c5-9d03-d3f1b7bc5f00")
 	)
 	(segment
@@ -333260,7 +333260,7 @@
 		(end 423.94 9.01)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "148498ed-87a7-40f2-8779-42ae00fb98ca")
 	)
 	(segment
@@ -333268,7 +333268,7 @@
 		(end 422.85 9.34)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "17b73453-73d0-4840-a4b2-371284d412ea")
 	)
 	(segment
@@ -333276,7 +333276,7 @@
 		(end 353.6 125.29)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "1f9eb657-26dd-4cbb-b2e9-c46ed4bd528f")
 	)
 	(segment
@@ -333284,7 +333284,7 @@
 		(end 341.48 125.15)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "27ac9ea1-3bd3-49b3-834d-c8b0916b0523")
 	)
 	(segment
@@ -333292,7 +333292,7 @@
 		(end 440.989064 -5.4688)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "2c17bb9a-ac51-4e53-9ca3-10e83f2647aa")
 	)
 	(segment
@@ -333300,7 +333300,7 @@
 		(end 352.84 126.05)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "30f2af7d-f05e-47af-93ce-b07877221b24")
 	)
 	(segment
@@ -333308,7 +333308,7 @@
 		(end 489.205 -11.405)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "324b99c0-6b31-45c9-9bf3-db24d43fa87f")
 	)
 	(segment
@@ -333316,7 +333316,7 @@
 		(end 492.259999 74.069999)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "44ff86d1-0957-45cc-9b99-1a4b987cada9")
 	)
 	(segment
@@ -333324,7 +333324,7 @@
 		(end 489.23 -17.51)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "4fd3aac5-4da0-4744-bf83-09a37cb528c6")
 	)
 	(segment
@@ -333332,7 +333332,7 @@
 		(end 399.251998 9.721998)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "53c2ba90-594e-41a1-95ea-64dc46cb7427")
 	)
 	(segment
@@ -333340,7 +333340,7 @@
 		(end 491.606398 74.069999)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "550a5c63-0384-4661-836f-c4bbb44b9cc7")
 	)
 	(segment
@@ -333348,7 +333348,7 @@
 		(end 482.6788 -5.4688)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "5da0b915-0127-43b3-bf99-976ec173bf35")
 	)
 	(segment
@@ -333356,7 +333356,7 @@
 		(end 426.510263 9.01)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "607d01aa-be78-412b-8c35-eb391c6e2def")
 	)
 	(segment
@@ -333364,7 +333364,7 @@
 		(end 342.38 126.05)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "722d4191-7bd5-4a7f-a9ce-a4741a48fe88")
 	)
 	(segment
@@ -333372,7 +333372,7 @@
 		(end 423.61 9.34)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "906657c4-863e-45ac-b104-513b9c3b7bb0")
 	)
 	(segment
@@ -333380,7 +333380,7 @@
 		(end 489.205 -17.485)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "93c95f8b-59e3-4d55-8e68-3a1cdb3ef78f")
 	)
 	(segment
@@ -333388,7 +333388,7 @@
 		(end 492.62 73.709998)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "bb58f312-e993-46e7-a29c-f1771738cb99")
 	)
 	(segment
@@ -333396,7 +333396,7 @@
 		(end 399.23 61.067204)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "c2396ffd-2f46-4349-92bd-1913fe088815")
 	)
 	(segment
@@ -333404,7 +333404,7 @@
 		(end 486.32 -9.11)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "d78a4ccf-db05-49ea-9cb6-62029187b933")
 	)
 	(segment
@@ -333412,7 +333412,7 @@
 		(end 399.23 9.743996)
 		(width 0.1524)
 		(layer "F.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "dbfe89fb-ad48-4158-a615-c243fdbbfb58")
 	)
 	(via
@@ -333420,7 +333420,7 @@
 		(size 0.45)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "0340915c-772e-4bf2-b4dd-eb13be55ff94")
 	)
 	(via
@@ -333428,7 +333428,7 @@
 		(size 0.45)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "21accf8a-27d3-4b57-bac5-7097187fdd7a")
 	)
 	(via
@@ -333436,7 +333436,7 @@
 		(size 0.45)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "4be55f04-ef07-40e9-8ea7-2d8f0648d299")
 	)
 	(via
@@ -333444,7 +333444,7 @@
 		(size 0.45)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "58a75a40-22e1-4a84-9557-4ad0af85b241")
 	)
 	(via
@@ -333452,7 +333452,7 @@
 		(size 0.45)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "6f7691f8-e598-400a-8eae-2e3706bbec2f")
 	)
 	(via
@@ -333460,7 +333460,7 @@
 		(size 0.45)
 		(drill 0.3)
 		(layers "F.Cu" "B.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "b7cba32d-2ef7-4c3d-847b-dc904e29d81e")
 	)
 	(segment
@@ -333468,7 +333468,7 @@
 		(end 399.222796 61.06)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "09872987-bc8a-4873-aa46-55eb678c6aeb")
 	)
 	(segment
@@ -333476,7 +333476,7 @@
 		(end 492.62 65.69)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "1c858c58-3c6d-495b-8d3a-b3dab1ac7eec")
 	)
 	(segment
@@ -333484,7 +333484,7 @@
 		(end 399.633996 9.34)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "2bb264ac-45c5-4a7f-86de-d6391d6e01bb")
 	)
 	(segment
@@ -333492,7 +333492,7 @@
 		(end 388.51 61.06)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "368de288-e7d9-4a56-bbec-a9e105ad65cd")
 	)
 	(segment
@@ -333500,7 +333500,7 @@
 		(end 353.6 125.29)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "4013117f-2b45-402e-a3ae-7ffc355eac16")
 	)
 	(segment
@@ -333508,7 +333508,7 @@
 		(end 486.73 59.8)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "46f931fd-1e02-493e-8c76-fd7abbeacf21")
 	)
 	(segment
@@ -333516,7 +333516,7 @@
 		(end 355.51 94.06)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "4ecb6dac-9614-4869-a4b0-257061235a21")
 	)
 	(segment
@@ -333524,7 +333524,7 @@
 		(end 486.73 -8.93)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "69a2ccb0-f8b1-485f-9ebc-e03964ccc5cc")
 	)
 	(segment
@@ -333532,7 +333532,7 @@
 		(end 355.02 123.87)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "6be55d39-4a57-43bb-b30b-ec7e89e1e8ac")
 	)
 	(segment
@@ -333540,7 +333540,7 @@
 		(end 355.51 111.15)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "aa483d9d-cd4f-49dd-9969-8e28b397f104")
 	)
 	(segment
@@ -333548,7 +333548,7 @@
 		(end 355.02 111.64)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "c907771e-5bee-4dbe-99b6-e44e9f30ea16")
 	)
 	(segment
@@ -333556,7 +333556,7 @@
 		(end 400.25 9.34)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "cfccb253-d800-41f0-a8b1-dffda376ca21")
 	)
 	(segment
@@ -333564,7 +333564,7 @@
 		(end 399.251998 9.721998)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "d3be84b1-931c-4567-9e81-b93e93051874")
 	)
 	(segment
@@ -333572,7 +333572,7 @@
 		(end 492.62 71.91)
 		(width 0.1524)
 		(layer "B.Cu")
-		(net "DIN2")
+		(net "DIN2_TIN")
 		(uuid "ee1f2a78-2c9a-4dc2-9324-cf4d236e011d")
 	)
 	(segment
@@ -350321,10 +350321,10 @@
 		)
 	)
 	(zone
-		(net "/Isolated digital IO, Fan controller, Encoder/ISO_DOUT1")
+		(net "/Isolated digital IO, Fan controller, Encoder/RS485_A_ISO")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30008)
+		(priority 30001)
 		(attr
 			(teardrop
 				(type padvia)
@@ -350339,19 +350339,18 @@
 		)
 		(polygon
 			(pts
-				(xy 499.51395 -44.526611) (xy 499.66635 -44.526611) (xy 499.66635 -44.65985) (xy 499.644032 -44.713732)
-				(xy 499.544944 -45.852918) (xy 498.495718 -45.754282) (xy 498.397082 -44.705056) (xy 499.536268 -44.605968)
+				(xy 510.328048 -46.79068) (xy 510.04068 -47.078048) (xy 508.695201 -46.754787) (xy 508.995718 -45.745718)
+				(xy 510.004787 -45.445201)
 			)
 		)
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
-				(xy 499.54177 -45.849177) (xy 499.545957 -45.841261) (xy 499.545964 -45.84118) (xy 499.644032 -44.713731)
-				(xy 499.644034 -44.713724) (xy 499.665459 -44.662001) (xy 499.66635 -44.657524) (xy 499.66635 -44.538311)
-				(xy 499.662923 -44.530038) (xy 499.65465 -44.526611) (xy 499.529394 -44.526611) (xy 499.521121 -44.530038)
-				(xy 499.517694 -44.538311) (xy 499.518131 -44.541479) (xy 499.536268 -44.605967) (xy 499.536267 -44.605967)
-				(xy 499.536268 -44.605968) (xy 498.408818 -44.704035) (xy 498.400874 -44.708166) (xy 498.398177 -44.716705)
-				(xy 498.494811 -45.744634) (xy 498.498998 -45.75255) (xy 498.505365 -45.755188) (xy 499.533213 -45.851815)
+				(xy 510.043152 -47.075118) (xy 510.045313 -47.073414) (xy 510.323414 -46.795313) (xy 510.326841 -46.78704)
+				(xy 510.326517 -46.784308) (xy 510.274022 -46.565812) (xy 510.00767 -45.457204) (xy 510.002406 -45.44996)
+				(xy 509.993561 -45.448561) (xy 509.99299 -45.448714) (xy 509.001783 -45.743911) (xy 508.994834 -45.749556)
+				(xy 508.993911 -45.751784) (xy 508.698724 -46.742956) (xy 508.699647 -46.751862) (xy 508.706597 -46.757507)
+				(xy 508.707204 -46.75767) (xy 510.021392 -47.073414) (xy 510.034307 -47.076516)
 			)
 		)
 	)
@@ -350440,13 +350439,7 @@
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
-				(xy 489.029191 -45.750355) (xy 489.033651 -45.749389) (xy 489.035284 -45.74868) (xy 489.041505 -45.742248)
-				(xy 489.041652 -45.741876) (xy 489.042132 -45.734781) (xy 489.042101 -45.734655) (xy 489.041227 -45.732263)
-				(xy 488.230453 -44.093021) (xy 488.227671 -44.089403) (xy 488.225286 -44.087316) (xy 488.217581 -44.084421)
-				(xy 488.081396 -44.084421) (xy 488.076923 -44.085309) (xy 488.073241 -44.086835) (xy 488.068964 -44.089883)
-				(xy 487.259528 -45.004387) (xy 487.257229 -45.008329) (xy 487.256648 -45.010017) (xy 487.257193 -45.01895)
-				(xy 487.257902 -45.020403) (xy 487.260925 -45.02426) (xy 488.14504 -45.761286) (xy 488.148643 -45.763334)
-				(xy 488.152366 -45.764646) (xy 488.156455 -45.765309)
+				(xy 488.0738 -44.084421) (xy 488.2262 -44.084421) (xy 489.05 -45.75) (xy 488.15 -45.765421) (xy 487.25 -45.015153)
 			)
 		)
 	)
@@ -350511,65 +350504,6 @@
 				(xy 492.229568 -45.004106) (xy 492.225373 -45.001534) (xy 490.511849 -44.399582) (xy 490.50291 -44.400073)
 				(xy 490.499703 -44.402345) (xy 490.400795 -44.501253) (xy 490.397369 -44.509525) (xy 490.397382 -44.510066)
 				(xy 490.451364 -45.675214) (xy 490.45517 -45.68332) (xy 490.463515 -45.686364)
-			)
-		)
-	)
-	(zone
-		(net "GND")
-		(layer "F.Cu")
-		(uuid "2e7a3253-7e84-4dec-b0a2-d553ae7070cf")
-		(hatch edge 0.5)
-		(priority 33)
-		(connect_pads yes
-			(clearance 0.1524)
-		)
-		(min_thickness 0.1524)
-		(fill yes
-			(thermal_gap 0.1524)
-			(thermal_bridge_width 0.508)
-			(smoothing fillet)
-			(radius 0.254)
-			(island_removal_mode 0)
-		)
-		(polygon
-			(pts
-				(xy 360.4 171) (xy 361.6 171) (xy 361.6 173.4) (xy 360.4 173.4)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 361.353263 171.001445) (xy 361.374343 171.005637) (xy 361.428534 171.016417) (xy 361.455632 171.027641)
-				(xy 361.513173 171.066088) (xy 361.533911 171.086826) (xy 361.564428 171.132497) (xy 361.5771 171.174273)
-				(xy 361.5771 171.910969) (xy 361.589452 171.973067) (xy 361.592288 171.979913) (xy 361.590581 171.980619)
-				(xy 361.6 172.011666) (xy 361.6 172.2719) (xy 361.582407 172.320238) (xy 361.537858 172.345958)
-				(xy 361.5248 172.3471) (xy 361.519031 172.3471) (xy 361.456932 172.359452) (xy 361.456931 172.359453)
-				(xy 361.386508 172.406508) (xy 361.339453 172.476931) (xy 361.339452 172.476932) (xy 361.3271 172.539031)
-				(xy 361.3271 173.310971) (xy 361.327462 173.314648) (xy 361.326217 173.31477) (xy 361.319111 173.360965)
-				(xy 361.280439 173.394885) (xy 361.253178 173.4) (xy 361.134527 173.4) (xy 361.086189 173.382407)
-				(xy 361.070047 173.360393) (xy 361.068856 173.361082) (xy 361.0005 173.242685) (xy 360.907314 173.149499)
-				(xy 360.831836 173.105922) (xy 360.798771 173.066517) (xy 360.798771 173.015077) (xy 360.802879 173.006182)
-				(xy 360.802739 173.006111) (xy 360.809544 172.992784) (xy 360.811542 172.988424) (xy 360.820541 172.96879)
-				(xy 360.822754 172.963731) (xy 360.832754 172.939731) (xy 360.834846 172.934442) (xy 360.843846 172.910442)
-				(xy 360.848471 172.89605) (xy 360.855471 172.87005) (xy 360.85654 172.86585) (xy 360.86254 172.84085)
-				(xy 360.864059 172.833819) (xy 360.869059 172.807819) (xy 360.870859 172.796099) (xy 360.873859 172.770099)
-				(xy 360.874435 172.76411) (xy 360.876435 172.73811) (xy 360.876783 172.732069) (xy 360.877783 172.706069)
-				(xy 360.877763 172.693427) (xy 360.876763 172.669427) (xy 360.876355 172.662887) (xy 360.874355 172.638887)
-				(xy 360.873681 172.632415) (xy 360.870681 172.608415) (xy 360.869752 172.602041) (xy 360.865752 172.578041)
-				(xy 360.862787 172.564143) (xy 360.856787 172.541143) (xy 360.855059 172.535026) (xy 360.848059 172.512026)
-				(xy 360.846136 172.506127) (xy 360.838136 172.483127) (xy 360.835144 172.475214) (xy 360.826144 172.453214)
-				(xy 360.823747 172.447661) (xy 360.813747 172.425661) (xy 360.807096 172.41266) (xy 360.783096 172.37066)
-				(xy 360.773118 172.355334) (xy 360.759118 172.336334) (xy 360.755933 172.332158) (xy 360.746522 172.320238)
-				(xy 360.725945 172.294173) (xy 360.725933 172.294158) (xy 360.713643 172.280338) (xy 360.679661 172.246356)
-				(xy 360.665841 172.234066) (xy 360.665826 172.234054) (xy 360.627877 172.204094) (xy 360.623654 172.200873)
-				(xy 360.604663 172.18688) (xy 360.60356 172.186162) (xy 360.58934 172.176904) (xy 360.572534 172.1673)
-				(xy 360.547332 172.152899) (xy 360.53434 172.146253) (xy 360.512343 172.136255) (xy 360.512339 172.136253)
-				(xy 360.506786 172.133856) (xy 360.50677 172.133849) (xy 360.484789 172.124857) (xy 360.476883 172.121867)
-				(xy 360.469214 172.1192) (xy 360.453873 172.113864) (xy 360.45189 172.113217) (xy 360.411388 172.08151)
-				(xy 360.4 172.041722) (xy 360.4 171.261406) (xy 360.401445 171.246736) (xy 360.402611 171.240872)
-				(xy 360.416417 171.171463) (xy 360.427639 171.144368) (xy 360.46609 171.086823) (xy 360.486823 171.06609)
-				(xy 360.544368 171.027639) (xy 360.571463 171.016417) (xy 360.629201 171.004932) (xy 360.646737 171.001445)
-				(xy 360.661407 171) (xy 361.338593 171)
 			)
 		)
 	)
@@ -350639,6 +350573,65 @@
 				(xy 505.59925 -44.707449) (xy 505.592053 -44.703353) (xy 504.375395 -44.512676) (xy 504.366691 -44.514781)
 				(xy 504.365316 -44.515956) (xy 504.265961 -44.615311) (xy 504.262535 -44.623583) (xy 504.262676 -44.625395)
 				(xy 504.276877 -44.716006) (xy 504.453353 -45.842052) (xy 504.458019 -45.849693) (xy 504.466006 -45.851888)
+			)
+		)
+	)
+	(zone
+		(net "GND")
+		(layer "F.Cu")
+		(uuid "2e7a3253-7e84-4dec-b0a2-d553ae7070cf")
+		(hatch edge 0.5)
+		(priority 33)
+		(connect_pads yes
+			(clearance 0.1524)
+		)
+		(min_thickness 0.1524)
+		(fill yes
+			(thermal_gap 0.1524)
+			(thermal_bridge_width 0.508)
+			(smoothing fillet)
+			(radius 0.254)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 360.4 171) (xy 361.6 171) (xy 361.6 173.4) (xy 360.4 173.4)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 361.353263 171.001445) (xy 361.374343 171.005637) (xy 361.428534 171.016417) (xy 361.455632 171.027641)
+				(xy 361.513173 171.066088) (xy 361.533911 171.086826) (xy 361.564428 171.132497) (xy 361.5771 171.174273)
+				(xy 361.5771 171.910969) (xy 361.589452 171.973067) (xy 361.592288 171.979913) (xy 361.590581 171.980619)
+				(xy 361.6 172.011666) (xy 361.6 172.2719) (xy 361.582407 172.320238) (xy 361.537858 172.345958)
+				(xy 361.5248 172.3471) (xy 361.519031 172.3471) (xy 361.456932 172.359452) (xy 361.456931 172.359453)
+				(xy 361.386508 172.406508) (xy 361.339453 172.476931) (xy 361.339452 172.476932) (xy 361.3271 172.539031)
+				(xy 361.3271 173.310971) (xy 361.327462 173.314648) (xy 361.326217 173.31477) (xy 361.319111 173.360965)
+				(xy 361.280439 173.394885) (xy 361.253178 173.4) (xy 361.134527 173.4) (xy 361.086189 173.382407)
+				(xy 361.070047 173.360393) (xy 361.068856 173.361082) (xy 361.0005 173.242685) (xy 360.907314 173.149499)
+				(xy 360.831836 173.105922) (xy 360.798771 173.066517) (xy 360.798771 173.015077) (xy 360.802879 173.006182)
+				(xy 360.802739 173.006111) (xy 360.809544 172.992784) (xy 360.811542 172.988424) (xy 360.820541 172.96879)
+				(xy 360.822754 172.963731) (xy 360.832754 172.939731) (xy 360.834846 172.934442) (xy 360.843846 172.910442)
+				(xy 360.848471 172.89605) (xy 360.855471 172.87005) (xy 360.85654 172.86585) (xy 360.86254 172.84085)
+				(xy 360.864059 172.833819) (xy 360.869059 172.807819) (xy 360.870859 172.796099) (xy 360.873859 172.770099)
+				(xy 360.874435 172.76411) (xy 360.876435 172.73811) (xy 360.876783 172.732069) (xy 360.877783 172.706069)
+				(xy 360.877763 172.693427) (xy 360.876763 172.669427) (xy 360.876355 172.662887) (xy 360.874355 172.638887)
+				(xy 360.873681 172.632415) (xy 360.870681 172.608415) (xy 360.869752 172.602041) (xy 360.865752 172.578041)
+				(xy 360.862787 172.564143) (xy 360.856787 172.541143) (xy 360.855059 172.535026) (xy 360.848059 172.512026)
+				(xy 360.846136 172.506127) (xy 360.838136 172.483127) (xy 360.835144 172.475214) (xy 360.826144 172.453214)
+				(xy 360.823747 172.447661) (xy 360.813747 172.425661) (xy 360.807096 172.41266) (xy 360.783096 172.37066)
+				(xy 360.773118 172.355334) (xy 360.759118 172.336334) (xy 360.755933 172.332158) (xy 360.746522 172.320238)
+				(xy 360.725945 172.294173) (xy 360.725933 172.294158) (xy 360.713643 172.280338) (xy 360.679661 172.246356)
+				(xy 360.665841 172.234066) (xy 360.665826 172.234054) (xy 360.627877 172.204094) (xy 360.623654 172.200873)
+				(xy 360.604663 172.18688) (xy 360.60356 172.186162) (xy 360.58934 172.176904) (xy 360.572534 172.1673)
+				(xy 360.547332 172.152899) (xy 360.53434 172.146253) (xy 360.512343 172.136255) (xy 360.512339 172.136253)
+				(xy 360.506786 172.133856) (xy 360.50677 172.133849) (xy 360.484789 172.124857) (xy 360.476883 172.121867)
+				(xy 360.469214 172.1192) (xy 360.453873 172.113864) (xy 360.45189 172.113217) (xy 360.411388 172.08151)
+				(xy 360.4 172.041722) (xy 360.4 171.261406) (xy 360.401445 171.246736) (xy 360.402611 171.240872)
+				(xy 360.416417 171.171463) (xy 360.427639 171.144368) (xy 360.46609 171.086823) (xy 360.486823 171.06609)
+				(xy 360.544368 171.027639) (xy 360.571463 171.016417) (xy 360.629201 171.004932) (xy 360.646737 171.001445)
+				(xy 360.661407 171) (xy 361.338593 171)
 			)
 		)
 	)
@@ -350870,10 +350863,8 @@
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
-				(xy 485.54255 -45.84925) (xy 485.546647 -45.842051) (xy 485.737323 -44.625395) (xy 485.735218 -44.616691)
-				(xy 485.734037 -44.61531) (xy 485.634689 -44.515962) (xy 485.626416 -44.512535) (xy 485.624606 -44.512675)
-				(xy 484.407945 -44.703353) (xy 484.400306 -44.708019) (xy 484.398111 -44.716006) (xy 484.494811 -45.744634)
-				(xy 484.498998 -45.75255) (xy 484.505365 -45.755188) (xy 485.533993 -45.851888)
+				(xy 485.630482 -44.511755) (xy 485.738245 -44.619518) (xy 485.544944 -45.852918) (xy 484.495718 -45.754282)
+				(xy 484.397082 -44.705056)
 			)
 		)
 	)
@@ -351922,73 +351913,6 @@
 		)
 	)
 	(zone
-		(net "/Isolated digital IO, Fan controller, Encoder/RS485_A_ISO")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30001)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 510.328048 -46.79068) (xy 510.04068 -47.078048) (xy 508.695201 -46.754787) (xy 508.995718 -45.745718)
-				(xy 510.004787 -45.445201)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 510.043152 -47.075118) (xy 510.045313 -47.073414) (xy 510.323414 -46.795313) (xy 510.326841 -46.78704)
-				(xy 510.326517 -46.784308) (xy 510.274022 -46.565812) (xy 510.00767 -45.457204) (xy 510.002406 -45.44996)
-				(xy 509.993561 -45.448561) (xy 509.99299 -45.448714) (xy 509.001783 -45.743911) (xy 508.994834 -45.749556)
-				(xy 508.993911 -45.751784) (xy 508.698724 -46.742956) (xy 508.699647 -46.751862) (xy 508.706597 -46.757507)
-				(xy 508.707204 -46.75767) (xy 510.021392 -47.073414) (xy 510.034307 -47.076516)
-			)
-		)
-	)
-	(zone
-		(net "/Isolated digital IO, Fan controller, Encoder/RS485_A_ISO")
-		(layer "F.Cu")
-		(hatch none 0.1)
-		(priority 30007)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 507.761755 -44.619518) (xy 507.869518 -44.511755) (xy 509.102918 -44.705056) (xy 509.004282 -45.754282)
-				(xy 507.955056 -45.852918)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 508.994634 -45.755188) (xy 509.00255 -45.751001) (xy 509.005188 -45.744634) (xy 509.101888 -44.716006)
-				(xy 509.09925 -44.707449) (xy 509.092053 -44.703353) (xy 507.875395 -44.512676) (xy 507.866691 -44.514781)
-				(xy 507.865316 -44.515956) (xy 507.765961 -44.615311) (xy 507.762535 -44.623583) (xy 507.762676 -44.625395)
-				(xy 507.776877 -44.716006) (xy 507.953353 -45.842052) (xy 507.958019 -45.849693) (xy 507.966006 -45.851888)
-			)
-		)
-	)
-	(zone
 		(net "GND")
 		(layer "F.Cu")
 		(uuid "af03c29f-2fa9-47ba-8588-e53ccc289eb4")
@@ -352052,6 +351976,41 @@
 				(xy 342.893859 151.659978) (xy 343.002622 151.606808) (xy 343.002626 151.606805) (xy 343.091805 151.517626)
 				(xy 343.091806 151.517625) (xy 343.147198 151.404319) (xy 343.1579 151.330863) (xy 343.157899 151.306722)
 				(xy 344.968477 151.298642)
+			)
+		)
+	)
+	(zone
+		(net "/Isolated digital IO, Fan controller, Encoder/ISO_DOUT1")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30008)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 499.51395 -44.526611) (xy 499.66635 -44.526611) (xy 499.66635 -44.65985) (xy 499.644032 -44.713732)
+				(xy 499.544944 -45.852918) (xy 498.495718 -45.754282) (xy 498.397082 -44.705056) (xy 499.536268 -44.605968)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 499.54177 -45.849177) (xy 499.545957 -45.841261) (xy 499.545964 -45.84118) (xy 499.644032 -44.713731)
+				(xy 499.644034 -44.713724) (xy 499.665459 -44.662001) (xy 499.66635 -44.657524) (xy 499.66635 -44.538311)
+				(xy 499.662923 -44.530038) (xy 499.65465 -44.526611) (xy 499.529394 -44.526611) (xy 499.521121 -44.530038)
+				(xy 499.517694 -44.538311) (xy 499.518131 -44.541479) (xy 499.536268 -44.605967) (xy 499.536267 -44.605967)
+				(xy 499.536268 -44.605968) (xy 498.408818 -44.704035) (xy 498.400874 -44.708166) (xy 498.398177 -44.716705)
+				(xy 498.494811 -45.744634) (xy 498.498998 -45.75255) (xy 498.505365 -45.755188) (xy 499.533213 -45.851815)
 			)
 		)
 	)
@@ -352950,6 +352909,39 @@
 				(xy 401.287838 144.95913) (xy 401.286596 144.958432) (xy 401.294317 144.94471) (xy 401.313665 144.910327)
 				(xy 401.337004 144.853437) (xy 401.342926 144.837095) (xy 401.34953 144.756352) (xy 401.350375 144.746022)
 				(xy 401.375864 144.679758) (xy 401.433131 144.637794) (xy 401.475956 144.630293) (xy 403.964608 144.630293)
+			)
+		)
+	)
+	(zone
+		(net "/Isolated digital IO, Fan controller, Encoder/RS485_A_ISO")
+		(layer "F.Cu")
+		(hatch none 0.1)
+		(priority 30007)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 507.761755 -44.619518) (xy 507.869518 -44.511755) (xy 509.102918 -44.705056) (xy 509.004282 -45.754282)
+				(xy 507.955056 -45.852918)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 508.994634 -45.755188) (xy 509.00255 -45.751001) (xy 509.005188 -45.744634) (xy 509.101888 -44.716006)
+				(xy 509.09925 -44.707449) (xy 509.092053 -44.703353) (xy 507.875395 -44.512676) (xy 507.866691 -44.514781)
+				(xy 507.865316 -44.515956) (xy 507.765961 -44.615311) (xy 507.762535 -44.623583) (xy 507.762676 -44.625395)
+				(xy 507.776877 -44.716006) (xy 507.953353 -45.842052) (xy 507.958019 -45.849693) (xy 507.966006 -45.851888)
 			)
 		)
 	)
@@ -355053,6 +355045,39 @@
 		)
 	)
 	(zone
+		(net "/Trigger switch matrix, Power modules coupling/CH2_SENSE+")
+		(layer "B.Cu")
+		(hatch none 0.1)
+		(priority 30002)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 458.8984 -44.075056) (xy 459.1016 -44.075056) (xy 459.811661 -45.083887) (xy 459 -45.756056)
+				(xy 458.188339 -45.083887)
+			)
+		)
+		(filled_polygon
+			(layer "B.Cu")
+			(pts
+				(xy 459.007463 -45.749875) (xy 459.803329 -45.090786) (xy 459.807515 -45.08287) (xy 459.805434 -45.075041)
+				(xy 459.105095 -44.080022) (xy 459.097531 -44.075229) (xy 459.095527 -44.075056) (xy 458.904473 -44.075056)
+				(xy 458.8962 -44.078483) (xy 458.894905 -44.080022) (xy 458.194565 -45.075041) (xy 458.192606 -45.083779)
+				(xy 458.19667 -45.090786) (xy 458.992537 -45.749875) (xy 459.001095 -45.752513)
+			)
+		)
+	)
+	(zone
 		(net "/Isolated digital IO, Fan controller, Encoder/ISO_DOUT2")
 		(layer "B.Cu")
 		(hatch none 0.1)
@@ -355082,6 +355107,39 @@
 				(xy 496.234037 -44.61531) (xy 496.134689 -44.515962) (xy 496.126416 -44.512535) (xy 496.124606 -44.512675)
 				(xy 494.907945 -44.703353) (xy 494.900306 -44.708019) (xy 494.898111 -44.716006) (xy 494.994811 -45.744634)
 				(xy 494.998998 -45.75255) (xy 495.005365 -45.755188) (xy 496.033993 -45.851888)
+			)
+		)
+	)
+	(zone
+		(net "/Trigger switch matrix, Power modules coupling/CH2_SENSE-")
+		(layer "B.Cu")
+		(hatch none 0.1)
+		(priority 30001)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(fill yes
+			(island_removal_mode 1)
+		)
+		(polygon
+			(pts
+				(xy 455.3984 -44.075056) (xy 455.6016 -44.075056) (xy 456.311661 -45.083887) (xy 455.5 -45.756056)
+				(xy 454.688339 -45.083887)
+			)
+		)
+		(filled_polygon
+			(layer "B.Cu")
+			(pts
+				(xy 455.507463 -45.749875) (xy 456.303329 -45.090786) (xy 456.307515 -45.08287) (xy 456.305434 -45.075041)
+				(xy 455.605095 -44.080022) (xy 455.597531 -44.075229) (xy 455.595527 -44.075056) (xy 455.404473 -44.075056)
+				(xy 455.3962 -44.078483) (xy 455.394905 -44.080022) (xy 454.694565 -45.075041) (xy 454.692606 -45.083779)
+				(xy 454.69667 -45.090786) (xy 455.492537 -45.749875) (xy 455.501095 -45.752513)
 			)
 		)
 	)
@@ -356202,39 +356260,6 @@
 		)
 	)
 	(zone
-		(net "/Trigger switch matrix, Power modules coupling/CH2_SENSE-")
-		(layer "B.Cu")
-		(hatch none 0.1)
-		(priority 30001)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 455.3984 -44.075056) (xy 455.6016 -44.075056) (xy 456.311661 -45.083887) (xy 455.5 -45.756056)
-				(xy 454.688339 -45.083887)
-			)
-		)
-		(filled_polygon
-			(layer "B.Cu")
-			(pts
-				(xy 455.507463 -45.749875) (xy 456.303329 -45.090786) (xy 456.307515 -45.08287) (xy 456.305434 -45.075041)
-				(xy 455.605095 -44.080022) (xy 455.597531 -44.075229) (xy 455.595527 -44.075056) (xy 455.404473 -44.075056)
-				(xy 455.3962 -44.078483) (xy 455.394905 -44.080022) (xy 454.694565 -45.075041) (xy 454.692606 -45.083779)
-				(xy 454.69667 -45.090786) (xy 455.492537 -45.749875) (xy 455.501095 -45.752513)
-			)
-		)
-	)
-	(zone
 		(net "/Trigger switch matrix, Power modules coupling/CH2_IN_NEG")
 		(layer "B.Cu")
 		(uuid "9d100b33-e8c4-41e2-8b1d-3f561a6bd3cc")
@@ -356371,39 +356396,6 @@
 				(xy 448.984445 81.00138) (xy 449.003256 80.955963) (xy 449.030474 80.915228) (xy 449.065228 80.880474)
 				(xy 449.105963 80.853256) (xy 449.151378 80.834445) (xy 449.175096 80.829727) (xy 449.211831 80.822421)
 				(xy 449.236411 80.82) (xy 451.763589 80.82)
-			)
-		)
-	)
-	(zone
-		(net "/Trigger switch matrix, Power modules coupling/CH2_SENSE+")
-		(layer "B.Cu")
-		(hatch none 0.1)
-		(priority 30002)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy 458.8984 -44.075056) (xy 459.1016 -44.075056) (xy 459.811661 -45.083887) (xy 459 -45.756056)
-				(xy 458.188339 -45.083887)
-			)
-		)
-		(filled_polygon
-			(layer "B.Cu")
-			(pts
-				(xy 459.007463 -45.749875) (xy 459.803329 -45.090786) (xy 459.807515 -45.08287) (xy 459.805434 -45.075041)
-				(xy 459.105095 -44.080022) (xy 459.097531 -44.075229) (xy 459.095527 -44.075056) (xy 458.904473 -44.075056)
-				(xy 458.8962 -44.078483) (xy 458.894905 -44.080022) (xy 458.194565 -45.075041) (xy 458.192606 -45.083779)
-				(xy 458.19667 -45.090786) (xy 458.992537 -45.749875) (xy 459.001095 -45.752513)
 			)
 		)
 	)

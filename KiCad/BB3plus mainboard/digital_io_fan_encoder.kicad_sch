@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "${project_name}")
-		(date "2026-11-20")
+		(date "2026-11-25")
 		(rev "${project_version}")
 		(company "${project_creator}")
 		(comment 1 "${project_license}")
@@ -8059,7 +8059,7 @@
 		)
 	)
 	(circle
-		(center 269.24 48.26)
+		(center 272.415 48.26)
 		(radius 0.635)
 		(stroke
 			(width 0.1524)
@@ -8085,7 +8085,7 @@
 		(uuid "13bb1bc9-5138-4a7e-9fd1-6db0755e5ffa")
 	)
 	(circle
-		(center 269.24 43.18)
+		(center 272.415 43.18)
 		(radius 0.635)
 		(stroke
 			(width 0.1524)
@@ -8098,7 +8098,7 @@
 		(uuid "22db497a-c8f8-4667-9de8-c5769e8995f0")
 	)
 	(circle
-		(center 269.24 40.64)
+		(center 272.415 40.64)
 		(radius 0.635)
 		(stroke
 			(width 0.1524)
@@ -8111,8 +8111,8 @@
 		(uuid "239d3576-e960-45eb-b8ff-5985d4b5be1e")
 	)
 	(rectangle
-		(start 267.97 34.29)
-		(end 270.51 59.69)
+		(start 271.145 34.29)
+		(end 273.685 59.69)
 		(stroke
 			(width 0)
 			(type default)
@@ -8137,7 +8137,7 @@
 		(uuid "4812890b-f86d-42ab-ade4-bce96669d10a")
 	)
 	(circle
-		(center 269.24 53.34)
+		(center 272.415 53.34)
 		(radius 0.635)
 		(stroke
 			(width 0.1524)
@@ -8163,7 +8163,7 @@
 		(uuid "6a0ed227-994b-4da7-a6fb-58ff455a3b7d")
 	)
 	(circle
-		(center 269.24 55.88)
+		(center 272.415 55.88)
 		(radius 0.635)
 		(stroke
 			(width 0.1524)
@@ -8176,7 +8176,7 @@
 		(uuid "6ddac57d-0a54-4881-ae41-05ff9377bcbd")
 	)
 	(circle
-		(center 269.24 45.72)
+		(center 272.415 45.72)
 		(radius 0.635)
 		(stroke
 			(width 0.1524)
@@ -8189,7 +8189,7 @@
 		(uuid "94b37ff4-6c8c-489d-a330-c8c4ff4e3dd5")
 	)
 	(circle
-		(center 269.24 35.56)
+		(center 272.415 35.56)
 		(radius 0.635)
 		(stroke
 			(width 0.1524)
@@ -8215,7 +8215,7 @@
 		(uuid "b493c685-132d-46f0-83ef-ce4f6b430102")
 	)
 	(circle
-		(center 269.24 58.42)
+		(center 272.415 58.42)
 		(radius 0.635)
 		(stroke
 			(width 0.1524)
@@ -8241,7 +8241,7 @@
 		(uuid "e62ef63e-cb0e-4964-b6a1-d48e00761432")
 	)
 	(circle
-		(center 269.24 38.1)
+		(center 272.415 38.1)
 		(radius 0.635)
 		(stroke
 			(width 0.1524)
@@ -8254,7 +8254,7 @@
 		(uuid "e8f89f8c-8f77-4dd3-b5c0-2a1fba577a42")
 	)
 	(circle
-		(center 269.24 50.8)
+		(center 272.415 50.8)
 		(radius 0.635)
 		(stroke
 			(width 0.1524)
@@ -8268,7 +8268,7 @@
 	)
 	(text "GND_ISO 4"
 		(exclude_from_sim no)
-		(at 267.335 44.45 0)
+		(at 270.51 44.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8280,7 +8280,7 @@
 	)
 	(text "Rear panel I/O connector"
 		(exclude_from_sim no)
-		(at 248.92 33.02 0)
+		(at 252.095 33.02 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -8332,7 +8332,7 @@
 	)
 	(text "UART_RX_DIN1 8"
 		(exclude_from_sim no)
-		(at 267.335 54.61 0)
+		(at 270.51 54.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8354,9 +8354,9 @@
 		)
 		(uuid "4eed7b03-8391-4016-9c9e-c7a38ca50257")
 	)
-	(text "DOUT2 6"
+	(text "DOUT2/Trigger Out 6"
 		(exclude_from_sim no)
-		(at 267.335 49.53 0)
+		(at 270.51 49.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8380,7 +8380,7 @@
 	)
 	(text "RS485_A_ISO 2"
 		(exclude_from_sim no)
-		(at 267.335 39.37 0)
+		(at 270.51 39.37 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8392,7 +8392,7 @@
 	)
 	(text "DOUT3 7"
 		(exclude_from_sim no)
-		(at 267.335 52.07 0)
+		(at 270.51 52.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8404,7 +8404,7 @@
 	)
 	(text "+VCC_ISO 1"
 		(exclude_from_sim no)
-		(at 267.335 36.83 0)
+		(at 270.51 36.83 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8416,7 +8416,7 @@
 	)
 	(text "UART_TX_DOUT1 5"
 		(exclude_from_sim no)
-		(at 267.335 46.99 0)
+		(at 270.51 46.99 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8442,7 +8442,7 @@
 	)
 	(text "RS485_A_ISO 3"
 		(exclude_from_sim no)
-		(at 267.335 41.91 0)
+		(at 270.51 41.91 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8454,7 +8454,7 @@
 	)
 	(text "DIN3 10"
 		(exclude_from_sim no)
-		(at 267.335 59.69 0)
+		(at 270.51 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8504,9 +8504,9 @@
 		)
 		(uuid "f71734df-ff69-4d3d-a61d-d569d93a8d44")
 	)
-	(text "DIN2 9"
+	(text "DIN2/Trigger In 9"
 		(exclude_from_sim no)
-		(at 267.335 57.15 0)
+		(at 270.51 57.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8646,6 +8646,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "55053082-a29b-49d9-994e-76c2a4b4c693")
+	)
+	(junction
+		(at 101.6 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "60d94345-3f4f-4567-b615-81ab6995464c")
 	)
 	(junction
 		(at 60.96 165.1)
@@ -10188,7 +10194,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 101.6) (xy 109.22 101.6)
+			(xy 93.98 101.6) (xy 101.6 101.6)
 		)
 		(stroke
 			(width 0)
@@ -10605,6 +10611,16 @@
 			(type default)
 		)
 		(uuid "a68fbc28-068d-47b3-b4f3-0690570aefc4")
+	)
+	(wire
+		(pts
+			(xy 101.6 101.6) (xy 109.22 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9af7399-b3b0-45df-b27b-f0125bc6dadf")
 	)
 	(wire
 		(pts
@@ -11861,7 +11877,7 @@
 			)
 		)
 	)
-	(global_label "RS485_TX_EN_DOUT2"
+	(global_label "RS485_TX_EN_DOUT2_TOUT"
 		(shape input)
 		(at 35.56 55.88 180)
 		(fields_autoplaced yes)
@@ -11874,7 +11890,7 @@
 		)
 		(uuid "346f3e49-5457-401b-a593-ebb65ddf3fd0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 20.0855 55.88 0)
+			(at 16.191 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11959,7 +11975,7 @@
 			)
 		)
 	)
-	(global_label "DIN2"
+	(global_label "DIN2_TIN"
 		(shape output)
 		(at 33.02 63.5 180)
 		(fields_autoplaced yes)
@@ -11972,7 +11988,7 @@
 		)
 		(uuid "8761e54c-c814-4e71-8fa0-4a897ddd53f0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 28.2981 63.5 0)
+			(at 25.5889 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13828,7 +13844,7 @@
 				)
 			)
 		)
-		(property "Mouser" "187-CL10A105KB8NNNC "
+		(property "Mouser" "187-CL10A105KL8NNNC"
 			(at 68.58 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -13839,7 +13855,7 @@
 				)
 			)
 		)
-		(property "TME" "CL10A105KB8NNNC"
+		(property "TME" "CL10B105KB8NQNC"
 			(at 68.58 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -14724,6 +14740,83 @@
 			(project "BB3plus mainboard"
 				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/830c9101-e201-40d1-8c34-0dbed89b71c3"
 					(reference "#SUPPLY052")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 101.6 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "368ae7ff-c0c6-4198-a222-1ae16e80ee4d")
+		(property "Reference" "#FLG015"
+			(at 101.6 99.695 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 101.6 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.889 0.889)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 101.6 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "83d8d8f5-f7af-4f78-9c62-4c3f8ac2cb93")
+		)
+		(instances
+			(project "BB3plus mainboard"
+				(path "/1df84e4f-233a-4f72-9418-c0020706bb76/830c9101-e201-40d1-8c34-0dbed89b71c3"
+					(reference "#FLG015")
 					(unit 1)
 				)
 			)
@@ -17068,7 +17161,7 @@
 				)
 			)
 		)
-		(property "Mouser" "187-CL10A105KB8NNNC "
+		(property "Mouser" "187-CL10A105KL8NNNC"
 			(at 121.92 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -17079,7 +17172,7 @@
 				)
 			)
 		)
-		(property "TME" "CL10A105KB8NNNC"
+		(property "TME" "CL10B105KB8NQNC"
 			(at 121.92 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -19158,7 +19251,7 @@
 				)
 			)
 		)
-		(property "Mouser" "187-CL10A105KB8NNNC "
+		(property "Mouser" "187-CL10A105KL8NNNC"
 			(at 142.24 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -19169,7 +19262,7 @@
 				)
 			)
 		)
-		(property "TME" "CL10A105KB8NNNC"
+		(property "TME" "CL10B105KB8NQNC"
 			(at 142.24 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -21210,7 +21303,7 @@
 				)
 			)
 		)
-		(property "Mouser" "187-CL10A105KB8NNNC "
+		(property "Mouser" "187-CL10A105KL8NNNC"
 			(at 137.16 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -21221,7 +21314,7 @@
 				)
 			)
 		)
-		(property "TME" "CL10A105KB8NNNC"
+		(property "TME" "CL10B105KB8NQNC"
 			(at 137.16 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -22787,7 +22880,7 @@
 				)
 			)
 		)
-		(property "TME" "C0805C102J5GAC"
+		(property "TME" "CL10B102KB8NNNC"
 			(at 177.8 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -22853,7 +22946,7 @@
 				)
 			)
 		)
-		(property "Arrow (EUROPE)" "C0805C102J5GAC"
+		(property "Arrow (EUROPE)" ""
 			(at 177.8 58.42 0)
 			(hide yes)
 			(show_name no)

@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "${project_name}")
-		(date "2026-11-20")
+		(date "2026-11-25")
 		(rev "${project_version}")
 		(company "${project_creator}")
 		(comment 1 "${project_license}")
@@ -12611,7 +12611,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 63.5) (xy 101.6 63.5)
+			(xy 93.98 63.5) (xy 99.06 63.5)
 		)
 		(stroke
 			(width 0)
@@ -13814,9 +13814,9 @@
 			)
 		)
 	)
-	(global_label "RS485_TX_EN_DOUT2"
+	(global_label "RS485_TX_EN_DOUT2_TOUT"
 		(shape output)
-		(at 101.6 63.5 0)
+		(at 99.06 63.5 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13827,7 +13827,7 @@
 		)
 		(uuid "13fb1376-f4c4-4832-9d86-48f6328e339d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 117.0745 63.5 0)
+			(at 118.429 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14825,7 +14825,7 @@
 			)
 		)
 	)
-	(global_label "DIN2"
+	(global_label "DIN2_TIN"
 		(shape input)
 		(at 101.6 149.86 0)
 		(fields_autoplaced yes)
@@ -14838,7 +14838,7 @@
 		)
 		(uuid "69aacccc-096b-42da-964c-c5cf23bf07ea")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.3219 149.86 0)
+			(at 109.0311 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

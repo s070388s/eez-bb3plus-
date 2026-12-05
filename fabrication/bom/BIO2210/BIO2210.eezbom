@@ -1424,7 +1424,7 @@
         "digikey": "1276-1009-1-ND",
         "mouser": "187-CL10B103KB8NNNC",
         "tme": "CL10B103KB8NNNC",
-        "lcsc": "C57112",
+        "lcsc": "C1588",
         "arrow-acna": "GRM033R61E103KA12D",
         "arrow-europe": "CL10B103KB8NNNC"
       },
@@ -1457,7 +1457,7 @@
       "partNumbers": {
         "digikey": "1276-CL10A105KA8NFNCCT-ND",
         "mouser": "187-CL10A105KL8NNNC",
-        "tme": "CL10B105KB8NQNC",
+        "tme": "CL10A105KB8NNNC",
         "lcsc": "C15849",
         "arrow-acna": "CL10A105KB8NNNC",
         "arrow-europe": "CL10A105KB8NNNC"
@@ -1474,7 +1474,7 @@
       "partNumbers": {
         "digikey": "1276-CL21A475KACLRNCCT-ND",
         "mouser": "187-CL21A475KAQNNNE",
-        "tme": "CL21A475KAQNNNE",
+        "tme": "GRM219R6YA475KA73D",
         "lcsc": "C1779"
       },
       "custom": {},
@@ -1825,13 +1825,14 @@
       "footprint": "PCM_EEZ_passives:R_0603_1608Metric",
       "partNumbers": {
         "digikey": "13-RC0603FR-1310KLCT-ND",
-        "mouser": "603-RC0603FR-1310KL",
-        "tme": "RC0603FR-0710K",
+        "mouser": "603-RC0603FR-0710KL",
+        "tme": "RC0603FR-1310KL",
         "lcsc": "C25804",
         "arrow-acna": "RC0603FR-1310KL",
         "arrow-europe": "RC0603FR-1310KL"
       },
-      "custom": {}
+      "custom": {},
+      "buyToBreak": true
     },
     {
       "id": "2751873e-c28a-460c-b365-ac0f7ffd34ad",
